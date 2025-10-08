@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>resQmap</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+</head>
+<body>
+    <div class="top-bar">
+        <h1>resQmap</h1>
+    </div>
+    <div class="main-flex">
+        <div class="container">
+            <div class="left-sidebar" id="left-sidebar">
+                <button id="close-sidebar" class="close-sidebar"></button>
+                <button id="dropdown-btn"> Data</button>
+                <button id="dropdown-btn2"> Data2</button>
+                <button id="add-marker-btn" class="add-marker-btn">Add Marker</button>
+                <div id="marker-table-container">
+                    <table id="marker-table">
+                        <thead>
+                            <tr>
+                                <th>Name</th>
+                                <th>Latitude</th>
+                                <th>Longitude</th>
+                                <th>Radius (km)</th>
+                                
+                                <th></th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <!-- Marker rows will be added here -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            <button id="sidebar-arrow" class="sidebar-arrow">&#8594;</button>
+            <div class="center-area">
+                <div id="map"></div>
+            </div>
+        </div>
+        <div class="bottom-bar">
+            <button id="close-bottom-bar" class="close-bottom-bar"></button>
+            <div class="dropdown-content" id="dropdown-content">
+                <button id="close-dropdown" class="close-dropdown">&times;</button>
+                <p>Data to be displayed.</p>
+            </div>
+        </div>
+    </div>
+    <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
